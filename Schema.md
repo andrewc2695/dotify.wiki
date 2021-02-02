@@ -23,16 +23,57 @@
 **column name** | **data type** | **details**
 --- | --- | ---
 `id` | integer | not null, primary key
+`title` | integer | not null, primary key
 `user_id` | integer | not null, indexed, foreign_key
 `song_id` | integer | not null, indexed, foreign_key
-`created_at ` | datetime | not null
+`created_at` | datetime | not null
 `updated_at` | datetime | not null
 
 * `user_id` references `users`
 * `song_id` references `songs`
-* index on `user_id` and `song_id`
+* index on `[:title, :user_id] unique: true`
+* index on `song_id`
 
 ### `Album`
 **column name** | **data type** | **details**
 --- | --- | ---
+`id` | integer | not null, primary key, indexed
+`title` | string | not null
+`song_id` | integer | not null, foreign_key
+`artist_id` | integer | not null, foreign_key
+
+
+* `song_id` references `songs`
+* `artist_id` references `artist`
+* index on `id, song_id, artist_id`
+
+### `Songs`
+**column name** | **data type** | **details**
+--- | --- | ---
+`id` | integer | not null, primary key, indexed
+`title` | string | not null
+`album_id` | integer | not null, foreign_key
+`artist_id` | integer | not null, foreign_key
+`ord` | integer | not null, foreign_key
+
+* `album_id` references `albums`
+* `artist_id` references `artist`
+* index on `id, song_id, artist_id`
+
+### `Artists`
+**column name** | **data type** | **details**
+--- | --- | ---
+`id` | integer | not null, primary key, indexed
+`name` | string | not null
+`album_id` | integer | not null, foreign_key
+`song_id` | integer | not null, foreign_key
+
+* `album_id` references `albums`
+* `song_id` references `songs`
+* index on `id, song_id, album_id`
+
+
+
+
+
 
