@@ -21,8 +21,8 @@
 ### `Playlists`
 
 **column name** | **data type** | **details**
-`id` | integer | not null, primary key
 --- | --- | ---
+`id` | integer | not null, primary key
 `user_id` | integer | not null, indexed, foreign_key
 `song_id` | integer | not null, indexed, foreign_key
 `created_at ` | datetime | not null
@@ -31,3 +31,8 @@
 * `user_id` references `users`
 * `song_id` references `songs`
 * index on `user_id` and `song_id`
+
+### `Album`
+**column name** | **data type** | **details**
+--- | --- | ---
+
