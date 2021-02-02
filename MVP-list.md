@@ -1,4 +1,4 @@
-1. Hosting on Heroku (02/08/2021)
+1. **Hosting on Heroku** (02/08/2021)
 2. New account creation/login and guest/demo login in. (02/09/2021, 2 days)
 * Users can log in and log out.
 3. Playlist CRUD (02/11/2021, 2 days) 
