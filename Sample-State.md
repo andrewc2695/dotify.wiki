@@ -51,7 +51,7 @@
   errors: {
     login: ["Incorrect username/password combination"],
     playListForm: ["Playlist Title cannot be blank", "Duplicate Song Added", "Title already 
-                   exists in your playlists"],
+                   exists in your playlists"]
   },
   session: { currentUserId: 1}
 }
