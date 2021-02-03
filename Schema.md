@@ -50,11 +50,8 @@
 --- | --- | ---
 `id` | integer | not null, primary key, indexed
 `title` | string | not null
-`song_id` | integer | not null, foreign_key
 `artist_id` | integer | not null, foreign_key
 
-
-* `song_id` references `songs`
 * `artist_id` references `artist`
 * index on `id, song_id, artist_id`
 
@@ -64,24 +61,17 @@
 `id` | integer | not null, primary key, indexed
 `title` | string | not null
 `album_id` | integer | not null, foreign_key
-`artist_id` | integer | not null, foreign_key
 `ord` | integer | not null, foreign_key
 
 * `album_id` references `albums`
-* `artist_id` references `artist`
-* index on `id, song_id, artist_id`
+* index on `id, song_id, album_id`
 
 ### `Artists`
 **column name** | **data type** | **details**
 --- | --- | ---
 `id` | integer | not null, primary key, indexed
 `name` | string | not null
-`album_id` | integer | not null, foreign_key
-`song_id` | integer | not null, foreign_key
-
-* `album_id` references `albums`
-* `song_id` references `songs`
-* index on `id, song_id, album_id`
+* index on `id`
 
 
 
