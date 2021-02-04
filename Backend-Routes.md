@@ -19,3 +19,15 @@
 * `POST /api/playlists` - creates a playlist
 * `PATCH /api/playlists` - edits a playlist
 * `DELETE api/playlists/:id` - removes a playlist
+
+### `songs`
+* `GET /api/songs` - returns all songs
+* `GET /api/songs/:id` - returns a specific song
+
+### `Albums`
+* `GET /api/albums` - returns all albums
+* `GET /api/albums/:id` - returns a specific album
+
+### `Artists`
+* `GET /api/artists` - returns all artists
+* `GET /api/artists/:id` - returns a specific artist
