@@ -73,6 +73,20 @@
 `name` | string | not null
 * index on `id`
 
+### `Genres`
+**column name** | **data type** | **details**
+--- | --- | ---
+`genre_name` | string | not, null
+
+
+### `Songs_In_Genres`
+**column name** | **data type** | **details**
+--- | --- | ---
+`genre_id` | integer | not null, foreign key, indexed
+`song_id` | integer | not null, foreign key, indexed
+
+* index on `genre_id` and `foreign id`
+* is a joins table
 
 
 
