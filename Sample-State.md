@@ -12,14 +12,14 @@
       6: {
         id: 6,
         title: "My Awesome Playlist",
-        user_id: 1,
+        userId: 1,
         mediaUrl: AWS url,
       }
     },
     songsOnPlayslist: {
       1: {
         id: 1,
-        song_id: 7,
+        songId: 7,
         playlist_id: 6,
       },
     },
@@ -27,7 +27,7 @@
       4: {
         id: 3,
         title: 'Space 1992: Rise of the Chaos Wizards',
-        artist_id: 2,
+        artistId: 2,
         mediaUrl: AWS url
       },
     },
@@ -35,7 +35,7 @@
       7: {
         id: 7,
         title: 'Rise Of The Chaos Wizards',
-        album_id: 3,
+        albumId: 3,
         ORD: 2,
       },
     },
