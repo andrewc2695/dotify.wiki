@@ -20,4 +20,4 @@
 * Will have a search bar users can type into.
 * Will search albums, artists, and songs for input.
 
-7. **Production READ ME(02/18/2021, 0.5 days)**
+7. ### **Production READ ME(02/18/2021, 0.5 days)**
