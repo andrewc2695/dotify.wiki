@@ -6,7 +6,7 @@
         id: 1,
         username: "ABC_Disorder",
         email: "abc@gmail.com",
-      }
+      },
     },
     playlists: {
       6: {
