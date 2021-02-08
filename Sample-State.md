@@ -1,3 +1,4 @@
+
 ```js 
 { entities: {
     users: {
@@ -5,28 +6,27 @@
         id: 1,
         username: "ABC_Disorder",
         email: "abc@gmail.com",
-        recently_played: [6]
       }
     },
     playlists: {
       6: {
         id: 6,
         title: "My Awesome Playlist",
-        user_id: 1
+        user_id: 1,
       }
     },
-    songs_on_playslist: {
+    songsOnPlayslist: {
       1: {
-        id: 1
+        id: 1,
         song_id: 7,
-        playlidt_id: 6
+        playlist_id: 6,
       }
     }
     album: {
       4: {
         id: 3,
-        title: 'Space 1992: Rise of the Chaos Wizards'
-        artisit_id: 2
+        title: 'Space 1992: Rise of the Chaos Wizards',
+        artist_id: 2,
       }
     },
     song: {
@@ -47,12 +47,15 @@
   ui: {
     loading: true/false,
     modal: true/false
-  }
-  errors: {
-    login: ["Incorrect username/password combination"],
-    playListForm: ["Playlist Title cannot be blank", "Duplicate Song Added", "Title already 
-                   exists in your playlists"]
   },
-  session: { currentUserId: 1}
+  errors: {
+    login: ["Incorrect username/password combination"]
+  },
+  session: { 
+    currentUserId: 1
+  },
+  currentSong: {
+    currentSongId: 7
+  }, 
 }
 ```
