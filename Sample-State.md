@@ -20,14 +20,14 @@
         id: 1,
         song_id: 7,
         playlist_id: 6,
-      }
-    }
+      },
+    },
     album: {
       4: {
         id: 3,
         title: 'Space 1992: Rise of the Chaos Wizards',
         artist_id: 2,
-      }
+      },
     },
     song: {
       7: {
@@ -35,13 +35,13 @@
         title: 'Rise Of The Chaos Wizards',
         album_id: 3,
         ORD: 2
-      }
+      },
     },
     artists: {
       2: {
         id: 2
         name: 'Gloryhammer'
-      }
+      },
     },
   },
   ui: {
