@@ -23,4 +23,4 @@
 
 ### `Artists`
 * `GET /api/artists` - returns all artists
-* `GET /api/artists/:id` - returns a specific artist
+* `GET /api/artists/:artistId` - returns a specific artist
