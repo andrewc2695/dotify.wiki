@@ -9,5 +9,5 @@ Frontend Routes and Components
     + `PlaylistIndexItem`
 + `/playlists/new`
   + `PlayListForm`
-+ `/playLists/:playlistId
++ `/playLists/:playlistId`
   + `PlayListShow`
