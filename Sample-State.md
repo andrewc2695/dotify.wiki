@@ -13,6 +13,7 @@
         id: 6,
         title: "My Awesome Playlist",
         user_id: 1,
+        mediaUrl: AWS url,
       }
     },
     songsOnPlayslist: {
@@ -27,6 +28,7 @@
         id: 3,
         title: 'Space 1992: Rise of the Chaos Wizards',
         artist_id: 2,
+        mediaUrl: AWS url
       },
     },
     song: {
@@ -34,13 +36,14 @@
         id: 7,
         title: 'Rise Of The Chaos Wizards',
         album_id: 3,
-        ORD: 2
+        ORD: 2,
       },
     },
     artists: {
       2: {
-        id: 2
-        name: 'Gloryhammer'
+        id: 2,
+        name: 'Gloryhammer',
+        mediaUrl: AWS url,
       },
     },
   },
