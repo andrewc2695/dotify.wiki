@@ -13,7 +13,8 @@
         id: 6,
         title: "My Awesome Playlist",
         userId: 1,
-        mediaUrl: AWS url,
+        mediaUrl https://www.google.com/searchq=gloryhammer+rise+of+the+chaos+wizards&source= 
+        lnms&tbm=isch&sa=X&ved=2ahUKEwid6-nOn9vuAhXUpZ4KHXGgA04Q_AUoBHoECA8QBg&biw=1137&bih=702&dpr=2#imgrc=lJKZFB2M9L7ltM,
       }
     },
     songsOnPlayslist: {
@@ -28,7 +29,8 @@
         id: 3,
         title: 'Space 1992: Rise of the Chaos Wizards',
         artistId: 2,
-        mediaUrl: AWS url
+        mediaUrl: mediaUrl https://www.google.com/searchq=gloryhammer+rise+of+the+chaos+wizards&source= 
+        lnms&tbm=isch&sa=X&ved=2ahUKEwid6-nOn9vuAhXUpZ4KHXGgA04Q_AUoBHoECA8QBg&biw=1137&bih=702&dpr=2#imgrc=lJKZFB2M9L7ltM,
       },
     },
     song: {
