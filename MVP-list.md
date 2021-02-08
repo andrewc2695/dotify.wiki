@@ -6,7 +6,7 @@
 
 3. ### **Playlist CRUD (02/11/2021, 2 days)** 
 * Users will be able to create playlists with songs.
-* Users will be able to edit playlist title, and songs on playlist.
+* Users will be able to edit playlist title, and add or remove songs on playlist.
 
 4. ### **Song playback with progress bar.(02/15/2021, 2 days)**
 * When playing a song there will be a continuous playback bar that represents where in the song the users is.
