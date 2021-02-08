@@ -1,13 +1,20 @@
 Frontend Routes and Components
++ `/`
+  + `songPlayerComponent`
+  + `sidebarComponent`
 + `/login`
   + `SessionForm`
 + `/signup`
   + `SessionFrom`
 + `/users/:userId`
   + `ProfileComponent`
-  + `PlayListIndex`
-    + `PlaylistIndexItem`
 + `/playlists/new`
   + `PlayListForm`
 + `/playLists/:playlistId`
   + `PlayListShow`
++ `/home`
+  + `homeComponent`
++ `/artist/artistId`
+  + `artistShow`
++ `/album/albumId`
+  + `albumShow`
