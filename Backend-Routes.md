@@ -6,7 +6,6 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` return the User information of playlists and recently played.
 * `POST /api/users` sign up
 
 ### `session`
@@ -14,19 +13,13 @@
 * `DELETE /api/session` - log out
 
 ### `playlists`
-* `GET /api/user/:id/playlists` - returns a users playlists
-* `GET /api/playlists/:id` - returns a specific playlist
+* `GET /api/playlists/:playlistId` - returns a specific playlist
 * `POST /api/playlists` - creates a playlist
-* `PATCH /api/playlists` - edits a playlist
-* `DELETE api/playlists/:id` - removes a playlist
-
-### `songs`
-* `GET /api/songs` - returns all songs
-* `GET /api/songs/:id` - returns a specific song
+* `PATCH /api/playlists/:playlistId` - edits a playlist
+* `DELETE api/playlists/:playlistId` - removes a playlist
 
 ### `Albums`
-* `GET /api/albums` - returns all albums
-* `GET /api/albums/:id` - returns a specific album
+* `GET /api/albums/:albumId` - returns a specific album
 
 ### `Artists`
 * `GET /api/artists` - returns all artists
