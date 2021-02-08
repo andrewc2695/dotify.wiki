@@ -11,5 +11,3 @@ Frontend Routes and Components
   + `PlayListForm`
 + `/playLists/:playlistId
   + `PlayListShow`
-+ `/chirps/:chirpId/edit`
-  + `ChirpForm`
