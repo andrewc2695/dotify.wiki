@@ -13,14 +13,14 @@
 * `DELETE /api/session` - log out
 
 ### `playlists`
-* `GET /api/playlists/:playlistId` - returns a specific playlist
+* `GET /api/playlists/:id` - returns a specific playlist
 * `POST /api/playlists` - creates a playlist
-* `PATCH /api/playlists/:playlistId` - edits a playlist
-* `DELETE api/playlists/:playlistId` - removes a playlist
+* `PATCH /api/playlists/:id` - edits a playlist
+* `DELETE api/playlists/:id` - removes a playlist
 
 ### `Albums`
-* `GET /api/albums/:albumId` - returns a specific album
+* `GET /api/albums/:id` - returns a specific album
 
 ### `Artists`
 * `GET /api/artists` - returns all artists
-* `GET /api/artists/:artistId` - returns a specific artist
+* `GET /api/artists/:id` - returns a specific artist
