@@ -14,7 +14,7 @@ Frontend Routes and Components
   + `PlayListShow`
 + `/home`
   + `homeComponent`
-+ `/artist/artistId`
++ `/artist/:artistId`
   + `artistShow`
-+ `/album/albumId`
++ `/album/:albumId`
   + `albumShow`
