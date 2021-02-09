@@ -26,7 +26,7 @@
 `id` | integer | not null, primary key
 `title` | integer | not null, primary key
 `user_id` | integer | not null, indexed, foreign_key
-`description` | text | null
+`description` | text |
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
@@ -55,7 +55,7 @@
 `artist_id` | integer | not null, foreign_key
 `year` | integer | not null
 
-* `artist_id` references `artist`
+* `artist_id` references `artists`
 * index on `artist_id`
 
 ### `songs`
