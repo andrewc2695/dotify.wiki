@@ -13,8 +13,7 @@
         id: 6,
         title: "My Awesome Playlist",
         userId: 1,
-        mediaUrl: "https://www.google.com/searchq=gloryhammer+rise+of+the+chaos+wizards&source= 
-        lnms&tbm=isch&sa=X&ved=2ahUKEwid6-nOn9vuAhXUpZ4KHXGgA04Q_AUoBHoECA8QBg&biw=1137&bih=702&dpr=2#imgrc=lJKZFB2M9L7ltM",
+        mediaUrl: "https://www.google.com/searchq=gloryhammer+rise+of+the+chaos+wizards&source=lnms&tbm=isch&sa=X&ved=2ahUKEwid6-nOn9vuAhXUpZ4KHXGgA04Q_AUoBHoECA8QBg&biw=1137&bih=702&dpr=2#imgrc=lJKZFB2M9L7ltM",
       }
     },
     songsOnPlayslist: {
@@ -29,8 +28,7 @@
         id: 3,
         title: 'Space 1992: Rise of the Chaos Wizards',
         artistId: 2,
-        mediaUrl: "mediaUrl https://www.google.com/searchq=gloryhammer+rise+of+the+chaos+wizards&source= 
-        lnms&tbm=isch&sa=X&ved=2ahUKEwid6-nOn9vuAhXUpZ4KHXGgA04Q_AUoBHoECA8QBg&biw=1137&bih=702&dpr=2#imgrc=lJKZFB2M9L7ltM",
+        mediaUrl: "https://www.google.com/searchq=gloryhammer+rise+of+the+chaos+wizards&source=lnms&tbm=isch&sa=X&ved=2ahUKEwid6-nOn9vuAhXUpZ4KHXGgA04Q_AUoBHoECA8QBg&biw=1137&bih=702&dpr=2#imgrc=lJKZFB2M9L7ltM",
       },
     },
     songs: {
@@ -45,8 +43,7 @@
       2: {
         id: 2,
         name: 'Gloryhammer',
-        mediaUrl: "mediaUrl https://www.google.com/searchq=gloryhammer+rise+of+the+chaos+wizards&source= 
-        lnms&tbm=isch&sa=X&ved=2ahUKEwid6-nOn9vuAhXUpZ4KHXGgA04Q_AUoBHoECA8QBg&biw=1137&bih=702&dpr=2#imgrc=lJKZFB2M9L7ltM",
+        mediaUrl: "mediaUrl https://www.google.com/searchq=gloryhammer+rise+of+the+chaos+wizards&source=lnms&tbm=isch&sa=X&ved=2ahUKEwid6-nOn9vuAhXUpZ4KHXGgA04Q_AUoBHoECA8QBg&biw=1137&bih=702&dpr=2#imgrc=lJKZFB2M9L7ltM",
       },
     },
   },
