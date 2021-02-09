@@ -24,7 +24,7 @@
         playlist_id: 6,
       },
     },
-    album: {
+    albums: {
       4: {
         id: 3,
         title: 'Space 1992: Rise of the Chaos Wizards',
@@ -33,7 +33,7 @@
         lnms&tbm=isch&sa=X&ved=2ahUKEwid6-nOn9vuAhXUpZ4KHXGgA04Q_AUoBHoECA8QBg&biw=1137&bih=702&dpr=2#imgrc=lJKZFB2M9L7ltM,
       },
     },
-    song: {
+    songs: {
       7: {
         id: 7,
         title: 'Rise Of The Chaos Wizards',
