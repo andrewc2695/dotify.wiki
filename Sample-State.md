@@ -46,6 +46,19 @@
       },
     },
   },
+  currentSong: {
+    audio { Audio },
+  },
+  searches: {
+    songs: {
+        id: 7,
+        title: 'Rise Of The Chaos Wizards',
+        albumId: 3,
+        ORD: 2,
+    }, 
+    albums: {},
+    artists: {},
+  },
   ui: {
     modal: true/false,
   },
