@@ -47,7 +47,7 @@
     },
   },
   currentSong: {
-    audio { Audio },
+    audio: Audio,
   },
   searches: {
     songs: {
