@@ -2,7 +2,7 @@ Frontend Routes and Components
 + `/`
   + `songPlayerComponent`
   + `sidebarComponent`
-  + `headerComponent
+  + `headerComponent`
 + `/login`
   + `SessionForm`
 + `/signup`
